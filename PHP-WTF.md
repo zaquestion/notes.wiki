@@ -17,7 +17,7 @@ Array
 )
 ```
 
-Because the plus operator in php treats number indexs like keys so it behaves like array_merge with keys
+Because the plus operator in PHP treats number indexes like keys, it behaves like array_merge with keys:
 ```
 php > $w2 = [];
 php > print_r($w2);
